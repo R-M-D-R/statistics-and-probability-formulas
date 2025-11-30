@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics & Probability Formula Sheet</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head>
+
+<body>
+  <header>
+    <h1>Statistics & Probability Formula Sheet</h1>
+  </header>
+
+  <main style="width: 40%;">
+    
+    <section>
+      <h2>AVERAGES</h2>
+      <ul>
+        <li><strong>Mean:</strong>
+          <ul class="bullet">
+            <li>\(\bar{x}\) is the mean</li>
+            <li>\(x\) is the data value</li>
+            <li>\(n\) is the number of data values</li>
+            <li>Σ is the sum (addition)</li>
+          </ul>
+		    \[ \bar{x} = \frac{\sum x}{n} \]
+        </li>
+
+        <li><strong>Median:</strong>
+          <ul class="bullet">
+            <li>is the middle value</li>
+            <li>\(n\) is the number of data values</li>
+            <li>its location is</li>
+          </ul>
+	        \[ \frac{n + 1}{2} \]
+        </li>
+
+        <li><strong>Range:</strong>
+        	\[ \text{(highest data value)} - \text{(lowest data value)} \]
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>VARIANCE</h2>
+      <ul>
+        <li><strong>Standard Deviation:</strong>
+	<ul class="bullet">
+		<li>\(\bar{x}\) is the mean</li>
+		<li>\(x\) is the data value</li>
+		<li>\(n\) is the number of data values</li>
+		<li>Σ is the sum (addition)</li>
+	</ul>
+          \[
+          s = \sqrt{\frac{\sum (x - \bar{x})^2}{n}}
+          \]
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>DISTRIBUTIONS</h2>
+      <ul>
+        <li><strong>Percentile Ranking:</strong>
+          \[ \frac{\text{number of scores equal to or less than the data score}}{\text{total number of scores}} \times 100 \]
+        </li>
+
+        <li><strong>Empirical Rule (68–95–99.7 Rule):</strong></li>
+	<ul class="centered-list">
+		<li>≈ 68% of the observations fall within 1 standard deviation above and below the mean</li>
+		<li>≈ 95% of the observations fall within 2 standard deviations above and below the mean</li>
+		<li>≈ 99.7% of the observations fall within 3 standard deviations above and below the mean</li>
+	</ul>
+      </ul>
+    </section>
+
+    <section>
+      <h2>PROBABILITY and ODDS</h2>
+      <ul>
+        <li><strong>Probability of an Event \(A\):</strong>
+          \[ P(A) = \frac{\text{number of ways event } A \text{ can occur}}{\text{total number of outcomes}} \]
+          \[ P(A) = \frac{\text{number of successful outcomes}}{\text{total number of outcomes}} \]
+ 
+        </li>
+
+        <li><strong>Odds in Favor:</strong>
+          \[
+          \text{success} : \text{failure}
+          \]
+        </li>
+
+        <li><strong>Odds Against:</strong>
+          \[
+          \text{failure} : \text{success}
+          \]
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>EXPECTATION</h2>
+      <ul>
+        <li><strong>Expected Value of One Event:</strong>
+          <ul class="bullet">
+		        <li>\( E = \text{the event} \)</li>
+            <li>\( A = \text{the value of the event} \)</li>
+        	</ul>
+          \[ P(E) \cdot A \]
+        </li>
+
+        <li><strong>Expected Value of \(k\) Events:</strong>
+          <ul class="bullet">
+		        <li>\(E = \text{the event} \)</li>
+            <li>\( A = \text{the value of the event} \)</li>
+        	</ul>
+          \[ P(E_1) \cdot A_1 + P(E_2) \cdot A_2 + \cdots + P(E_k) \cdot A_k \]
+        </li>
+      </ul>
+  
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© Me, Not You</p>
+  </footer>
+</body>
+</html>
